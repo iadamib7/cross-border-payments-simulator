@@ -1,0 +1,78 @@
+:root {
+  font-family: Inter, system-ui, sans-serif;
+  color: #e8eef7;
+  background: #0b1020;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; background: linear-gradient(180deg, #0b1020, #111933); }
+button, input, select { font: inherit; }
+
+.page {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 32px 20px 60px;
+}
+
+.hero, .content-grid, .metrics-grid, .lower-grid { margin-bottom: 24px; }
+.hero {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+.hero h1 { margin: 0 0 8px; font-size: 2.4rem; }
+.hero-copy { margin: 0; color: #b7c4d6; max-width: 780px; }
+.eyebrow { text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.8rem; color: #7db7ff; }
+
+.metrics-grid, .content-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+.metrics-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.card {
+  background: rgba(14, 22, 44, 0.82);
+  border: 1px solid rgba(131, 153, 199, 0.18);
+  border-radius: 18px;
+  padding: 20px;
+  box-shadow: 0 18px 60px rgba(0,0,0,0.24);
+}
+.metric-card h3 { margin: 8px 0; font-size: 2rem; }
+.helper { color: #9eb0ca; margin: 0; }
+.refresh-btn, .transfer-form button {
+  background: #7db7ff;
+  color: #0b1020;
+  border: none;
+  padding: 12px 16px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 700;
+}
+.transfer-form { display: grid; gap: 14px; }
+.transfer-form label { display: grid; gap: 8px; color: #dce5f3; }
+.transfer-form input, .transfer-form select {
+  background: #0b1020;
+  color: #ecf2fb;
+  border: 1px solid #2a3a61;
+  border-radius: 12px;
+  padding: 12px;
+}
+.inline-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+.chart-wrap { height: 260px; }
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: 10px 12px; border-bottom: 1px solid #263658; text-align: left; }
+.list-wrap { display: grid; gap: 12px; }
+.list-item { display: flex; justify-content: space-between; gap: 16px; padding: 14px 0; border-bottom: 1px solid #263658; }
+.error-banner, .loading {
+  margin-bottom: 20px;
+  padding: 14px 16px;
+  border-radius: 12px;
+  background: rgba(164, 59, 74, 0.2);
+  border: 1px solid rgba(255, 105, 125, 0.28);
+}
+@media (max-width: 960px) {
+  .metrics-grid, .content-grid, .lower-grid { grid-template-columns: 1fr; }
+  .hero { flex-direction: column; }
+}
